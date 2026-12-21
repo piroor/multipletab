@@ -1,6 +1,7 @@
 # History
 
  - master/HEAD
+   * Show outline of tabs to be selected while drag selection after long press on Tree Style Tab correctly. (regression on 3.2.4)
  - 3.2.6 (2026.11.18)
    * Fix wrongly shifted close box icons in ready-to-close tabs on Tree Style Tab.
  - 3.2.5 (2026.8.27)
