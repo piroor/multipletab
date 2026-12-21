@@ -374,11 +374,11 @@ async function registerToTST() {
         lightTree:          false, // We need to use "index". We can listen full tree item because lisning events are limited.
         style:              `
           :root:is(.left, .right) {
-            tab-item:is(.${Constants.kSELECTED}, .${Constants.kREADY_TO_SELECT})
-              :is(:not(.highlighted), .active)
+            /* The outline is drawn inside the tab, because containers of tabs clip overflowing contents. */
+            tab-item:is(.${Constants.kSELECTED}, .${Constants.kREADY_TO_SELECT}):is(:not(.highlighted), .active)
               tab-item-substance {
-              outline: thin solid Highlight;
-              outline-radius: 0.2em;
+              outline: 1px solid Highlight;
+              outline-offset: -1px;
             }
 
             tab-item.${Constants.kREADY_TO_CLOSE} {
